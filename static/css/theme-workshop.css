@@ -226,3 +226,28 @@ div.notices.info p {
   border-top: 30px solid #fd9827;
   background: #fff2db;
 }
+
+/* Keep long resource names, commands and tables within small screens. */
+@media (max-width: 768px) {
+  #body-inner {
+    overflow-wrap: anywhere;
+  }
+
+  #body-inner :not(pre) > code {
+    white-space: normal;
+  }
+
+  #body-inner pre {
+    overflow-x: auto;
+  }
+
+  #body-inner table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  #body-inner .anchor {
+    display: inline-block;
+    position: static;
+  }
+}

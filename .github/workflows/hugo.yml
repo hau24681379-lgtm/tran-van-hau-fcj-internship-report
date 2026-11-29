@@ -1,6 +1,7 @@
 name: Deploy Hugo site to GitHub Pages
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -19,7 +20,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: "0.134.3"
+          hugo-version: "0.168.0"
           extended: true
 
       - name: Build website

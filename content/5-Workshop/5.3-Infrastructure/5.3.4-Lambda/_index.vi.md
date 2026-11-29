@@ -12,7 +12,7 @@ draft: false
 2. Runtime settings → Handler `app.api` → Save; General configuration → 256 MB, timeout 15 giây, không gắn VPC.
 3. Environment variables → Edit → điền toàn bộ cấu hình bên dưới, gồm Cognito và monitoring; Save và kiểm tra. Không theo ảnh cũ chỉ có ba/bốn biến.
 4. Tạo `flashrush-manual-worker` cùng module/biến dùng chung, handler `app.worker`, Worker role, Python 3.12/ARM64, 256 MB/15 giây.
-5. Worker → Add trigger → SQS main queue ARN; batch size 1, window 0, maximum concurrency 5 nếu quota cho phép; bật ReportBatchItemFailures. Chờ Enabled, không tạo mapping trùng.
+5. Worker → Add trigger → chọn ARN của main queue `flashrush-manual-orders`; đặt **Batch size = 10** theo ảnh, **Batch window = 0 giây**, **Maximum concurrency = 5** nếu quota cho phép; bật **Report batch item failures** (`ReportBatchItemFailures`). Nhấn Add, chờ Enabled rồi mở Details để kiểm tra lại các giá trị đã lưu. Không tạo mapping trùng.
 6. API → Test → event HTTP API 2.0 bên dưới; kiểm tra statusCode=200 và items JSON, không chỉ trạng thái Lambda succeeded. Test này chưa kiểm tra Gateway/CORS.
 
 ```json
@@ -143,13 +143,15 @@ MONITORING_ALARM_NAMES=flashrush-manual-dlqalarm,flashrush-manual-queueagealarm,
 
 *Ảnh tham chiếu; đối chiếu cấu hình đầy đủ phía trên.*
 
-![Ảnh đang hiển thị Batch size = 10 trước khi sửa; chưa xác nhận giá trị 1](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-23.png)
+![Chọn main queue flashrush-manual-orders và đặt Batch size = 10](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-23.png)
 
-*Ảnh tham chiếu; đối chiếu cấu hình đầy đủ phía trên.*
+*Batch size = 10 là tối đa 10 message trong mỗi lần gọi Worker. Cuộn xuống và đặt Batch window = 0 giây; giá trị Batch window chưa nằm trong phần ảnh hiển thị.*
 
-![Ảnh chỉ thấy ô concurrency 5, checkbox đã bật và Add; Batch size/Batch window nằm ngoài ảnh](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-24.png)
+![Maximum concurrency = 5, bật Report batch item failures rồi nhấn Add](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-24.png)
 
-*Ảnh tham chiếu; đối chiếu cấu hình đầy đủ phía trên.*
+*Sau khi trigger chuyển sang Enabled, mở Details để xác nhận Batch size = 10, Batch window = 0, Maximum concurrency = 5 và ReportBatchItemFailures. Hai ảnh trên minh họa biểu mẫu tạo trigger, chưa xác nhận cấu hình đã lưu.*
+
+Với batch tối đa 10 message, kiểm thử Worker xử lý đủ các record trong thời hạn 15 giây và trả `batchItemFailures` đúng cho các message lỗi. Nếu cần tăng timeout, cập nhật visibility timeout của SQS theo hướng dẫn ở mục 5.3.2. Xem [cấu hình Lambda với SQS](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-configure.html).
 
 ![Main queue flashrush-manual-orders trong trạng thái Creating](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-25.png)
 

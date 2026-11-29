@@ -12,7 +12,7 @@ Prerequisites: five tables, SQS/DLQ, Cognito and complete execution roles. Use t
 2. Runtime settings → Handler `app.api` → Save; General configuration → 256 MB, timeout 15 seconds, no VPC.
 3. Environment variables → Edit → enter all settings below, including Cognito and monitoring; Save and verify. Ignore older three/four-variable screenshots.
 4. Create `flashrush-manual-worker` with the same modules/shared settings, handler `app.worker`, Worker role, Python 3.12/ARM64, 256 MB/15 seconds.
-5. Worker → Add trigger → main SQS queue ARN; batch size 1, window 0, maximum concurrency 5 if quota permits; enable ReportBatchItemFailures. Wait for Enabled; do not create duplicate mappings.
+5. Worker → Add trigger → select the main queue ARN for `flashrush-manual-orders`; set **Batch size = 10** as shown, **Batch window = 0 seconds**, and **Maximum concurrency = 5** if quota permits; enable **Report batch item failures** (`ReportBatchItemFailures`). Choose Add, wait for Enabled, then open Details to verify the saved values. Do not create duplicate mappings.
 6. API → Test → use the HTTP API 2.0 event below; require statusCode=200 and items JSON, not merely Lambda succeeded. This does not test Gateway/CORS.
 
 ```json
@@ -143,13 +143,15 @@ Historical images illustrate Console locations only. Fewer-table/variable/route 
 
 *Reference image; compare with the complete settings above.*
 
-![Historical Console evidence 23](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-23.png)
+![Select the flashrush-manual-orders main queue and set Batch size to 10](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-23.png)
 
-*Reference image; compare with the complete settings above.*
+*Batch size = 10 allows up to 10 messages per Worker invocation. Scroll down and set Batch window = 0 seconds; the batch-window value is outside the visible screenshot area.*
 
-![Historical Console evidence 24](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-24.png)
+![Set Maximum concurrency to 5, enable Report batch item failures and choose Add](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-24.png)
 
-*Reference image; compare with the complete settings above.*
+*Once the trigger is Enabled, open Details to confirm Batch size = 10, Batch window = 0, Maximum concurrency = 5 and ReportBatchItemFailures. These two screenshots show the creation form, not confirmation of the saved configuration.*
+
+With batches of up to 10 messages, test that the Worker processes all records within its 15-second timeout and returns the correct `batchItemFailures` for failed messages. If the timeout needs increasing, update the SQS visibility timeout as described in section 5.3.2. See [Lambda with SQS configuration](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-configure.html).
 
 ![Historical Console evidence 25](/images/5-Workshop/FLASHRUSH/evidence/5.3.4-Lambda/image-25.png)
 

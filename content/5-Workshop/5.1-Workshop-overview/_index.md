@@ -46,6 +46,15 @@ Cognito manages accounts and sign-in. JWT lets the API verify who sent a request
 
 This design requires no EC2 servers, Cognito Identity Pool, browser flow for obtaining AWS credentials through STS, or NAT Gateway.
 
+## Project documents and submission files
+
+- [Technical summary (.md)](/downloads/flashrush-submission/FLASHRUSH-project-summary.md): problem, solution, workflow, verification scope and costs.
+- [AWS architecture — submission export (.xml)](/downloads/flashrush-submission/FLASHRUSH-architecture.xml).
+- [Editable draw.io diagram (.drawio)](/downloads/flashrush-submission/FLASHRUSH-architecture.drawio).
+- [Full architecture image (.png)](/downloads/flashrush-submission/FLASHRUSH-architecture.png).
+
+These files describe the same FLASHRUSH scope with Cognito/JWT, ten AWS services and five DynamoDB tables. Actual test results will be added after completing the cases in section 5.5.
+
 ## FLASHRUSH demo video
 
 [Watch the demo video on Google Drive](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing).

@@ -46,6 +46,15 @@ Cognito quản lý tài khoản và đăng nhập. JWT giúp API xác minh ngư�
 
 Thiết kế này không cần máy chủ EC2, Cognito Identity Pool, luồng cấp thông tin xác thực AWS qua STS cho trình duyệt hoặc NAT Gateway.
 
+## Tài liệu dự án và file nộp
+
+- [Summary kỹ thuật (.md)](/downloads/flashrush-submission/FLASHRUSH-project-summary.md): bài toán, giải pháp, luồng xử lý, phạm vi kiểm chứng và chi phí.
+- [Kiến trúc AWS — bản XML để nộp (.xml)](/downloads/flashrush-submission/FLASHRUSH-architecture.xml).
+- [Sơ đồ có thể chỉnh sửa bằng draw.io (.drawio)](/downloads/flashrush-submission/FLASHRUSH-architecture.drawio).
+- [Ảnh kiến trúc đầy đủ (.png)](/downloads/flashrush-submission/FLASHRUSH-architecture.png).
+
+Các file mô tả cùng phạm vi FLASHRUSH với Cognito/JWT, 10 dịch vụ AWS và năm bảng DynamoDB. Kết quả kiểm thử thực tế được bổ sung khi hoàn thành các ca tại mục 5.5.
+
 ## Video demo FLASHRUSH
 
 [Xem video demo trên Google Drive](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing).

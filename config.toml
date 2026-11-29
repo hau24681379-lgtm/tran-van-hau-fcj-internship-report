@@ -1,6 +1,7 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://hau24681379-lgtm.github.io/tran-van-hau-fcj-internship-report/"
 relativeURLs = false
-canonifyURLs = false
+# Include the repository path in root-relative content links and images.
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo
