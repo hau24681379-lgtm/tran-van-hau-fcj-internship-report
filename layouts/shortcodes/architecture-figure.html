@@ -1,0 +1,8 @@
+{{- $caption := "FLASHRUSH architecture — 10 AWS services and 5 DynamoDB tables" -}}
+{{- if eq (.Get "lang") "vi" -}}
+  {{- $caption = "Kiến trúc FLASHRUSH — 10 dịch vụ AWS và 5 bảng DynamoDB" -}}
+{{- end -}}
+<figure>
+  <img src="{{ "images/5-Workshop/FLASHRUSH/flashrush-architecture-full.png" | relURL }}" alt="{{ $caption }}" loading="lazy">
+  <figcaption>{{ $caption }}</figcaption>
+</figure>
