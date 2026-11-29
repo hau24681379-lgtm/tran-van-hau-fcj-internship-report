@@ -29,8 +29,32 @@ To evaluate my internship objectively, I have assessed myself using the followin
 | 11 | **Contribution to the project/organization** | Work effectiveness, improvement ideas, and recognition from the team. | ✅ | ☐ | ☐ |
 | 12 | **Overall** | General assessment of the entire internship period. | ✅ | ☐ | ☐ |
 
+### Specific contributions to FLASHRUSH and the report
+
+In the FLASHRUSH team project, I designed part of the AWS infrastructure and contributed to developing and refining application features. My work focused on product and order data, asynchronous processing, access permissions and the user experience during Flash Sale campaigns.
+
+#### AWS infrastructure design
+
+I designed the Products and Orders data models in DynamoDB, defining access keys and how order states are stored. The design focused on conditional writes and transactions to protect inventory, handle out-of-stock cases and prevent repeated stock deductions when requests are retried.
+
+I designed SQS/DLQ queues to separate order acceptance from processing, support retries and retain messages that fail processing. I also designed separate IAM roles for the API and Worker, limiting permissions to each component's responsibilities. Beyond my main tasks, I supported team members with S3, CloudFront and Cognito deployment and resource cleanup after the lab.
+
+#### Application development
+
+I contributed to multiple Flash Sale campaign management, sale-window selection and campaign data preparation. For the countdown and sale-status features, I helped integrate backend data and fix issues involving upcoming campaigns so that the displayed information better matched campaign timing.
+
+I also improved the admin dashboard, refined the customer interface and navigation, and removed mock content. When integrating changes, I helped review code, resolve conflicts and fix related interface issues to maintain consistency across the application.
+
+### Lessons learned and reflection on my skills
+
+The project strengthened my understanding of serverless architecture, asynchronous order processing and AWS permissions. Supporting S3, CloudFront and Cognito deployment helped me understand frontend integration, content delivery and user authentication. I also gained a clearer appreciation of data protection, least-privilege access and resource cleanup to control costs.
+
+During the project, I practiced reading logs, identifying root causes, using Git and integrating the team's work. I learned to communicate responsibilities clearly, verify each change and act on feedback. I still need to improve how I explain issues and record test results with supporting evidence.
+
 ### Areas for Improvement
 
 - **Strengthen discipline:** Follow rules consistently, plan my work, and complete tasks on schedule.
 - **Improve problem-solving:** Practice analyzing issues, identifying root causes, and finding solutions to errors, while becoming less reliant on others' guidance.
 - **Develop communication skills:** Be more proactive in discussions, asking questions, and presenting ideas.
+- **Record tests systematically:** Complete the results table for login, ordering, permissions, retries and alerts, linking each result to a screenshot, log or video timestamp. Mark a case as passed only when supporting evidence is available.
+- **Maintain an accurate worklog:** Add daily results and update weeks still marked as planned when the work is complete.

@@ -29,8 +29,32 @@ Về thái độ và tác phong làm việc, tôi luôn cố gắng tuân thủ 
 | 11 | **Đóng góp vào dự án/tổ chức** | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team. | ✅ | ☐ | ☐ |
 | 12 | **Tổng thể** | Đánh giá chung về toàn bộ quá trình thực tập. | ✅ | ☐ | ☐ |
 
+### Đóng góp cụ thể trong FLASHRUSH và báo cáo
+
+Trong dự án nhóm FLASHRUSH, tôi phụ trách thiết kế một phần hạ tầng AWS và tham gia phát triển, hoàn thiện các chức năng ứng dụng. Công việc tập trung vào dữ liệu sản phẩm và đơn hàng, cơ chế xử lý bất đồng bộ, phân quyền truy cập và trải nghiệm người dùng trong các đợt Flash Sale.
+
+#### Thiết kế hạ tầng AWS
+
+Tôi thiết kế dữ liệu cho hai bảng Products và Orders trên DynamoDB, xác định khóa truy cập và cách lưu trạng thái đơn hàng. Phần thiết kế chú trọng sử dụng ghi có điều kiện và transaction để bảo vệ tồn kho, xử lý trường hợp hết hàng và hạn chế trừ kho lặp khi yêu cầu được gửi lại.
+
+Tôi thiết kế hàng đợi SQS/DLQ để tách bước tiếp nhận đơn khỏi bước xử lý, hỗ trợ retry và lưu các message xử lý lỗi. Đồng thời, xây dựng IAM role riêng cho API và Worker, giới hạn quyền theo nhiệm vụ của từng thành phần. Ngoài phần phụ trách chính, tôi hỗ trợ các thành viên triển khai S3, CloudFront, Cognito và dọn dẹp tài nguyên sau thực hành.
+
+#### Phát triển chức năng ứng dụng
+
+Tôi tham gia hoàn thiện chức năng quản lý nhiều chiến dịch Flash Sale, lựa chọn khung thời gian bán hàng và chuẩn bị dữ liệu chiến dịch. Với chức năng countdown và trạng thái bán hàng, tôi hỗ trợ lấy dữ liệu từ backend và sửa lỗi liên quan đến việc xử lý chiến dịch sắp diễn ra, giúp thông tin hiển thị phù hợp hơn với thời gian của chiến dịch.
+
+Bên cạnh đó, tôi cải tiến dashboard quản trị, tinh chỉnh giao diện người dùng và thanh điều hướng, đồng thời dọn dẹp các nội dung mô phỏng. Trong quá trình tích hợp các thay đổi, tôi tham gia rà soát mã nguồn, xử lý xung đột và sửa các lỗi giao diện liên quan để giữ tính nhất quán giữa các phần của ứng dụng.
+
+### Bài học và nhận xét về năng lực
+
+Qua dự án, tôi hiểu rõ hơn về kiến trúc serverless, xử lý đơn hàng bất đồng bộ và phân quyền trên AWS. Việc hỗ trợ triển khai S3, CloudFront và Cognito giúp tôi nắm rõ hơn cách kết nối giao diện, phân phối nội dung và xác thực người dùng. Tôi cũng nhận thức rõ tầm quan trọng của bảo vệ dữ liệu, cấp quyền tối thiểu và dọn dẹp tài nguyên để kiểm soát chi phí.
+
+Trong quá trình thực hiện, tôi rèn luyện kỹ năng đọc log, xác định nguyên nhân lỗi, sử dụng Git và phối hợp tích hợp các phần việc của nhóm. Tôi học cách trao đổi rõ phạm vi công việc, kiểm tra lại sau mỗi thay đổi và tiếp thu góp ý. Bản thân vẫn cần cải thiện khả năng trình bày vấn đề và ghi nhận kết quả kiểm thử bằng minh chứng cụ thể.
+
 ### Cần cải thiện
 
 - **Nâng cao tính kỷ luật:** Nghiêm túc tuân thủ nội quy, xây dựng thói quen làm việc có kế hoạch và đảm bảo hoàn thành nhiệm vụ đúng tiến độ.
 - **Cải thiện tư duy giải quyết vấn đề:** Rèn luyện khả năng phân tích, xác định nguyên nhân và tìm giải pháp khi gặp lỗi trong quá trình thực hành, hạn chế phụ thuộc vào sự hướng dẫn của người khác.
 - **Phát triển kỹ năng giao tiếp:** Chủ động hơn trong việc trao đổi, đặt câu hỏi và trình bày ý kiến.
+- **Ghi nhận kiểm thử có hệ thống:** Hoàn thiện bảng kết quả cho các ca đăng nhập, đặt hàng, phân quyền, retry và cảnh báo; gắn từng kết quả với ảnh, log hoặc mốc thời gian video. Chỉ cập nhật trạng thái đạt khi có bằng chứng tương ứng.
+- **Duy trì nhật ký thực tế:** Bổ sung kết quả theo từng ngày và cập nhật các tuần còn ở trạng thái kế hoạch khi công việc hoàn tất.
