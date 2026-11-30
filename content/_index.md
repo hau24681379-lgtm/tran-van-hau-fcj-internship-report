@@ -17,7 +17,7 @@ chapter: false
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082026
+&emsp; **Class:** IT2307V
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
