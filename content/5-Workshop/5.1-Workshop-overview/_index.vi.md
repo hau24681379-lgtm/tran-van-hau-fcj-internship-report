@@ -55,7 +55,9 @@ Thiết kế này không cần máy chủ EC2, Cognito Identity Pool, luồng c�
 
 Các file mô tả cùng phạm vi FLASHRUSH với Cognito/JWT, 10 dịch vụ AWS và năm bảng DynamoDB. Kết quả kiểm thử thực tế được bổ sung khi hoàn thành các ca tại mục 5.5.
 
-## Video demo FLASHRUSH
+## Website và video demo FLASHRUSH
+
+[Truy cập website FLASHRUSH](https://d1jcrzj4650vey.cloudfront.net/).
 
 [Xem video demo trên Google Drive](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing).
 

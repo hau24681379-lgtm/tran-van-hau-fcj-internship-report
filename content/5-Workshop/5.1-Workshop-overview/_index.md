@@ -55,7 +55,9 @@ This design requires no EC2 servers, Cognito Identity Pool, browser flow for obt
 
 These files describe the same FLASHRUSH scope with Cognito/JWT, ten AWS services and five DynamoDB tables. Actual test results will be added after completing the cases in section 5.5.
 
-## FLASHRUSH demo video
+## FLASHRUSH website and demo video
+
+[Visit the FLASHRUSH website](https://d1jcrzj4650vey.cloudfront.net/).
 
 [Watch the demo video on Google Drive](https://drive.google.com/file/d/1z2h2QY49NK0k1uhfzepWNxZrbwsTr-Vi/view?usp=sharing).
 
