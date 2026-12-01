@@ -24,7 +24,7 @@ Continue improving the Hugo internship report and adding advanced content.
 
 | Day | Task | Start Date | Expected Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday | Study AWS data lake architecture and data organization for analytics.<br>**Completed:** Submitted the Worklog on FCAJ Portal on 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>FCAJ Portal |
+| Monday | Study AWS data lake architecture and data organization for analytics.<br>**Completed:** Submitted the Worklog on FCAJ Portal on 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>[FCAJ Portal](https://hcm-portal.awsfcaj.com/self-service/workshop-submission) |
 | Tuesday | Study serverless querying with Athena and business visualization with QuickSight. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | Wednesday | Study AWS AI/ML services and model building and training with SageMaker. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | Thursday | Query sample data in S3 using Athena and clean up after the lab. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsfcaj.com/ |

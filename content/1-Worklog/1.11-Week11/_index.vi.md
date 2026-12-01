@@ -24,7 +24,7 @@ Tiếp tục hoàn thiện và bổ sung các phần nội dung nâng cao cho tr
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu kiến trúc hồ dữ liệu Data Lake trên AWS và phương pháp tổ chức lưu trữ dữ liệu phục vụ phân tích.<br>**Đã hoàn thành:** Nộp Worklog trên nền tảng FCAJ Portal ngày 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>FCAJ Portal |
+| 2 | Tìm hiểu kiến trúc hồ dữ liệu Data Lake trên AWS và phương pháp tổ chức lưu trữ dữ liệu phục vụ phân tích.<br>**Đã hoàn thành:** Nộp Worklog trên nền tảng FCAJ Portal ngày 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>[FCAJ Portal](https://hcm-portal.awsfcaj.com/self-service/workshop-submission) |
 | 3 | Nghiên cứu dịch vụ truy vấn dữ liệu phi máy chủ Amazon Athena và trực quan hóa báo cáo kinh doanh với Amazon QuickSight. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | 4 | Tìm hiểu tổng quan các dịch vụ AI/ML trên AWS và quy trình xây dựng, huấn luyện mô hình với Amazon SageMaker. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | 5 | Thực hành thử nghiệm truy vấn dữ liệu mẫu trên S3 bằng Amazon Athena và dọn dẹp tài nguyên sau bài lab. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsfcaj.com/ |
