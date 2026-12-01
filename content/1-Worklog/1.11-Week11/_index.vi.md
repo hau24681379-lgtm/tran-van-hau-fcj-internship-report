@@ -8,9 +8,9 @@ pre: "<b> 1.11. </b>"
 ---
 
 **Thời gian:** 30/11 – 04/12/2026  
-**Trạng thái:** Kế hoạch dự kiến
+**Trạng thái:** Đã nộp Worklog trên FCAJ Portal ngày 30/11/2026; các nội dung học tập vẫn theo kế hoạch dự kiến.
 
-> Ghi chú kế hoạch: Nội dung tuần 11 thuộc giai đoạn triển khai sắp tới và chưa diễn ra thực tế; danh mục công việc cùng kết quả dưới đây được xây dựng theo kế hoạch dự kiến và sẽ cập nhật minh chứng sau khi hoàn thành.
+> Ghi chú: Việc nộp Worklog trên FCAJ Portal đã hoàn thành ngày 30/11/2026. Các nội dung học tập và kết quả dự kiến dưới đây sẽ được cập nhật sau khi hoàn thành.
 
 ## Mục tiêu tuần 11
 
@@ -20,11 +20,11 @@ Tìm hiểu tổng quan các dịch vụ trí tuệ nhân tạo và học máy �
 
 Tiếp tục hoàn thiện và bổ sung các phần nội dung nâng cao cho trang báo cáo thực tập trên Hugo.
 
-## Các công việc dự kiến triển khai trong tuần này
+## Các công việc trong tuần này
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu kiến trúc hồ dữ liệu Data Lake trên AWS và phương pháp tổ chức lưu trữ dữ liệu phục vụ phân tích. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/ |
+| 2 | Tìm hiểu kiến trúc hồ dữ liệu Data Lake trên AWS và phương pháp tổ chức lưu trữ dữ liệu phục vụ phân tích.<br>**Đã hoàn thành:** Nộp Worklog trên nền tảng FCAJ Portal ngày 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>FCAJ Portal |
 | 3 | Nghiên cứu dịch vụ truy vấn dữ liệu phi máy chủ Amazon Athena và trực quan hóa báo cáo kinh doanh với Amazon QuickSight. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | 4 | Tìm hiểu tổng quan các dịch vụ AI/ML trên AWS và quy trình xây dựng, huấn luyện mô hình với Amazon SageMaker. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | 5 | Thực hành thử nghiệm truy vấn dữ liệu mẫu trên S3 bằng Amazon Athena và dọn dẹp tài nguyên sau bài lab. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsfcaj.com/ |
