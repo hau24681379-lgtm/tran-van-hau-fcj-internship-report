@@ -8,9 +8,7 @@ pre: "<b> 1.11. </b>"
 ---
 
 **Period:** 30/11 – 04/12/2026  
-**Status:** Worklog submitted on FCAJ Portal on 30/11/2026; learning activities remain planned.
-
-> Note: The Worklog was submitted on FCAJ Portal on 30/11/2026. The learning activities and expected outcomes below will be updated after completion.
+**Status:** Worklog submitted on FCAJ Portal on 30/11/2026.
 
 ## Week 11 Objectives
 
@@ -22,7 +20,7 @@ Continue improving the Hugo internship report and adding advanced content.
 
 ## Tasks This Week
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | Monday | Study AWS data lake architecture and data organization for analytics.<br>**Completed:** Submitted the Worklog on FCAJ Portal on 30/11/2026. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsfcaj.com/<br>[FCAJ Portal](https://hcm-portal.awsfcaj.com/self-service/workshop-submission) |
 | Tuesday | Study serverless querying with Athena and business visualization with QuickSight. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsfcaj.com/ |
@@ -30,7 +28,7 @@ Continue improving the Hugo internship report and adding advanced content.
 | Thursday | Query sample data in S3 using Athena and clean up after the lab. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsfcaj.com/ |
 | Friday | Update Week 11 practice results in Hugo and review the knowledge-summary sections. | 04/12/2026 | 04/12/2026 | https://workshop-sample.awsfcaj.com/ |
 
-## Week 11 Expected Outcomes
+## Week 11 Outcomes
 
 Understand S3 data lake architecture and data layering for analytics.
 
@@ -40,8 +38,8 @@ Understand the AWS AI/ML ecosystem and practical model deployment with SageMaker
 
 Update Week 11 documentation in Hugo with clearly separated illustrations.
 
-## Week 11 Anticipated Challenges
+## Week 11 Challenges
 
-**Controlling Athena scan costs:** Charges depend on data scanned by SQL queries. **Planned approach:** Partition data appropriately and limit queried columns on a small sample dataset.
+**Controlling Athena scan costs:** Charges depend on data scanned by SQL queries. **Approach:** Partition data appropriately and limit queried columns on a small sample dataset.
 
-**Avoiding ongoing SageMaker notebook or endpoint costs:** **Planned approach:** Use a limited test environment and stop or delete resources immediately after the session.
+**Avoiding ongoing SageMaker notebook or endpoint costs:** **Approach:** Use a limited test environment and stop or delete resources immediately after the session.
